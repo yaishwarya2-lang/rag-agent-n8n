@@ -59,7 +59,14 @@ a{color:var(--b)}
 .fgo.ghost{background:none;color:var(--ink);border:1.5px solid var(--ln)}
 .fgo:disabled{opacity:.5;cursor:default}
 .fcv{background:var(--sf);border:1.5px solid var(--ln);border-radius:14px;background-image:radial-gradient(var(--ln) 1px,transparent 1px);background-size:18px 18px;overflow-x:auto}
-.fcv svg{display:block;min-width:780px;width:100%;height:auto;color:var(--ink)}
+.fcv svg{
+  display:block;
+  width:90%;
+  min-width:0;
+  height:auto;
+  margin:0 auto;
+  color:var(--ink);
+}
 .n{cursor:pointer;outline:none}
 .n .b{fill:var(--sf);stroke:var(--ln);stroke-width:2.5;transition:stroke .2s}
 .n.run .b{stroke:var(--run);animation:pl 1s infinite}
